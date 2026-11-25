@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>NeuraFi Support</title>
+	<meta name="description" content="Help for your NeuraFi headphones, speakers and orders. Reach us by phone or chat.">
+	<link rel="icon" href="assets/neurafi-avatar.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header">
+		<div class="container">
+			<div class="bar">
+				<a class="brand" href="index.html">
+					<img src="assets/neurafi-avatar.png" alt="" width="40" height="40">
+					<span>Neura<span class="fi">Fi</span></span>
+					<span class="support">Support</span>
+				</a>
+				<nav class="nav" aria-label="Main">
+					<a href="index.html" aria-current="page">Home</a>
+					<a href="contact-us.html">Contact Us</a>
+				</nav>
+			</div>
+		</div>
+	</header>
+
+	<main id="main" class="container">
+		<section class="hero reveal" aria-labelledby="hero-title">
+			<div class="hero-inner">
+				<div class="hero-copy">
+					<span class="chip">NeuraFi Support</span>
+					<h1 id="hero-title">Help for your headphones, speakers and <span class="hl">orders.</span></h1>
+					<p class="lead">Track an order, start a return, or get your gear working again. Reach us by phone or chat.</p>
+					<div class="hero-actions">
+						<a class="btn btn-light" href="contact-us.html">Contact us &rarr;</a>
+						<button class="btn btn-ghost" type="button" data-chat-button>Chat now</button>
+					</div>
+				</div>
+				<div class="hero-logo">
+					<img src="assets/neurafi-logo.png" alt="NeuraFi">
+				</div>
+			</div>
+		</section>
+
+		<section class="order-box reveal d2" aria-labelledby="order-title">
+			<div class="order-text">
+				<h2 id="order-title">Where's my order?</h2>
+				<p>Your order number starts with ORD- and is in your confirmation email.</p>
+			</div>
+			<div class="order-side">
+				<form class="order-form" data-order-form novalidate>
+					<label class="visually-hidden" for="order-number">Order number</label>
+					<input id="order-number" name="order" type="text" autocomplete="off" placeholder="ORD-123456" aria-describedby="order-note order-error">
+					<button class="btn btn-blue" type="submit">Find my order</button>
+				</form>
+				<p class="order-note" id="order-note">We'll email a one-time code to confirm it's you.</p>
+				<p class="order-error" id="order-error" data-order-error role="alert" hidden></p>
+			</div>
+		</section>
+
+		<div class="section-head reveal d3">
+			<h2>What do you need help with?</h2>
+			<p>Pick a topic to get started.</p>
+		</div>
+		<div class="grid reveal d3">
+			<a class="card card-link" href="contact-us.html" data-chat-topic="orders">
+				<div class="tile tile-1" aria-hidden="true">
+					<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+				</div>
+				<h3>Orders and shipping</h3>
+				<p>Where your order is, when it ships, and tracking details.</p>
+				<span class="more">Get help <span class="arr" aria-hidden="true">&rarr;</span></span>
+			</a>
+			<a class="card card-link" href="contact-us.html" data-chat-topic="returns">
+				<div class="tile tile-2" aria-hidden="true">
+					<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+				</div>
+				<h3>Returns and exchanges</h3>
+				<p>Our return policy and how to start a return.</p>
+				<span class="more">Get help <span class="arr" aria-hidden="true">&rarr;</span></span>
+			</a>
+			<a class="card card-link" href="contact-us.html" data-chat-topic="warranty">
+				<div class="tile tile-3" aria-hidden="true">
+					<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+				</div>
+				<h3>Warranty and repairs</h3>
+				<p>Coverage details and how to file a warranty claim.</p>
+				<span class="more">Get help <span class="arr" aria-hidden="true">&rarr;</span></span>
+			</a>
+		</div>
+
+		<section class="talk reveal d3" aria-labelledby="talk-title">
+			<div class="copy">
+				<h2 id="talk-title">Prefer to talk it through?</h2>
+				<p>Call our AI voice assistant, or chat and ask to speak with a person during the chat.</p>
+			</div>
+			<div class="actions">
+				<a class="btn btn-navy" href="tel:+13374693458">(337) 469-3458</a>
+				<button class="btn btn-outline" type="button" data-chat-button>Chat now</button>
+			</div>
+		</section>
+
+		<footer class="site-footer">
+			<div class="who">
+				<img src="assets/neurafi-avatar.png" alt="" width="34" height="34">
+				<div><strong>NeuraFi</strong> &middot; Premium audio, because your ears deserve it.</div>
+			</div>
+			<small>&copy; 2026 NeuraFi. A fictitious brand for training.</small>
+		</footer>
+	</main>
+
+	<div class="toast" data-toast role="status" hidden></div>
+
+	<script src="assets/chat.js"></script>
+	<script type="text/javascript" src="https://orgfarm-2bce98631c.my.site.com/ESWChatsupportc1794337836950/assets/js/bootstrap.min.js" onload="initEmbeddedMessaging()"></script>
+</body>
+</html>
